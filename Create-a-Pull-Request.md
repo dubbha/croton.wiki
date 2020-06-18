@@ -8,7 +8,7 @@
  - Make commits of logical and atomic units.
  - Check format of your commit message
 
-### Commit messages
+### Commit messages recommendations
 
 Follow the [Conventional Commits](https://www.conventionalcommits.org/) convention in your commit messages.
 Incorporate the Trello task number (if you have one) in your commits so that it can be tracked back to the initial issue, e.g.:

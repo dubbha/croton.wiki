@@ -1,1 +1,9 @@
-Welcome to the croton wiki!
+# Welcome to Croton Wiki.
+> Toxic to cats and dogs.
+
+Croton is an app to help you take care of your plants.
+
+## Tables of Content
+* [Pull Request Rules and Commits Message Recommendations](https://github.com/dubbha/croton/wiki/Pull-Request-rules)
+* [Code Review Rules](https://github.com/dubbha/croton/wiki/Code-Review)
+* [Style Guides](https://github.com/dubbha/croton/wiki/Style-Guides)

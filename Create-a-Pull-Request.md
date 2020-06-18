@@ -16,6 +16,8 @@ Please describe what was done as mush detailed as possible. But keep the descrip
 * Updated
 * etc.
 
+_**Nice to have:** Add labels: fe, be, db, mobile to PR or commit messages._
+
 ### Commit messages recommendations
 
 Follow the [Conventional Commits](https://www.conventionalcommits.org/) convention in your commit messages.
@@ -24,3 +26,4 @@ Incorporate the Trello task number (if you have one) in your commits so that it 
 git commit -m "feat(42): add deep thought dependency"
 ```
 This will not be enforced in a pre-commit hook though, we're not developing a library, nor using release scripts analyzing commit messages.
+

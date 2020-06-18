@@ -8,6 +8,14 @@
  - Make commits of logical and atomic units.
  - Check format of your commit message
 
+### Pull Request Description
+
+Please describe what was done as mush detailed as possible. But keep the description simple and readable. Use labels such as: 
+* Added
+* Fixed
+* Updated
+* etc.
+
 ### Commit messages recommendations
 
 Follow the [Conventional Commits](https://www.conventionalcommits.org/) convention in your commit messages.

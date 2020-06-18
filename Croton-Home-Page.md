@@ -1,5 +1,6 @@
 # Welcome to Croton
 > Toxic to cats and dogs.
+
 Croton is an app to help you take care of your plants.
 
 ## Tables of Content

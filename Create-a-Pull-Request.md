@@ -10,10 +10,10 @@
 
 ### Pull Request Description
 
-Please describe what was done as mush detailed as possible. But keep the description simple and readable. Use labels such as: 
-* Added
-* Fixed
-* Updated
+Please describe what was done as detailed as possible. But keep the description simple and readable. Use verbs in present tense such as: 
+* add
+* fix
+* update
 * etc.
 
 _**Nice to have:** Add labels: fe, be, db, mobile to PR or commit messages._

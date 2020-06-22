@@ -7,4 +7,4 @@ Croton is an app to help you take care of your plants.
 * [Pull Request Rules and Commits Message Recommendations](https://github.com/dubbha/croton/wiki/Create-a-Pull-Request)
 * [Code Review Rules](https://github.com/dubbha/croton/wiki/Code-Review)
 * [Git Branching Strategy](https://github.com/dubbha/croton/wiki/Git-Branching-Strategy)
-* [Style Guides](https://github.com/dubbha/croton/wiki/Style-Guides)
+* [Code styles & Conventions](https://github.com/dubbha/croton/wiki/Code-styles-&-Conventions)

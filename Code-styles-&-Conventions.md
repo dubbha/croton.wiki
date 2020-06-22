@@ -1,8 +1,10 @@
-# Code styles & conventions
+# Code Styles & Conventions
 
 ## React
 We use [Airbnb React/JSX Style Guide](https://github.com/airbnb/javascript/tree/master/react) in our application.
 
-## React Native
+## TypeScript 
+[TypeScript StyleGuide and Coding Conventions](https://github.com/basarat/typescript-book/blob/master/docs/styleguide/styleguide.md)
 
-## NodeJS
+## React Native
+_TBA_

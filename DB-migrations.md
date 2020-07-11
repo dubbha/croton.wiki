@@ -5,7 +5,9 @@ List of some DB changes:
 * add a new field
 * remove field
 * add new table
+
 For example, we have a simple user entity.
+
 `
 @Entity()
 export default class User {

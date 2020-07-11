@@ -6,7 +6,8 @@ List of some DB changes:
 * remove field
 * add new table
 For example, we have a simple user entity.
-`@Entity()
+`
+@Entity()
 export default class User {
   @PrimaryGeneratedColumn()
   public id: string;
@@ -28,7 +29,8 @@ export default class User {
 
   @Column({ update: false, nullable: true })
   public facebookId?: string;
-}`
+}
+`
 And we want to change field name from 'facebookId' to 'facebookId1'.
 **First step** - do changes in code.
 **Second step** - run npm script `migration:generate:windows`. This command will generate a new migration file in the migrations folder. `{TIMESTAMP}-migration.ts`

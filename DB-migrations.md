@@ -80,6 +80,6 @@ export class migration1594505571213 implements MigrationInterface {
 ```
 **Third step** - run npm script `migration:run:windows`. This command will invoke the migration process.
 
-**Fourth step** - Check changes in DB, if everything is ok, commit your changes and add new migration file, if everything is fine, run `migration:revert:windows`.
+**Fourth step** - Check changes in DB, if everything is ok, commit your changes and add new migration file, if something wrong, run `migration:revert:windows`.
 
 **Fives step** - Enjoy!

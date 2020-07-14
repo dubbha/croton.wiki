@@ -62,7 +62,7 @@ export class migration1594505571213 implements MigrationInterface {
 
 }
 ```
-On this step we need to left only needed stings, that connected with our code changes, the finalized file will look like:
+On this step we need to left only needed strings, that connected with our code changes, the finalized file will look like:
 ```
 import {MigrationInterface, QueryRunner} from "typeorm";
 export class migration1594505571213 implements MigrationInterface {
